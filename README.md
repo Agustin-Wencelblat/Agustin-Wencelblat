@@ -1,4 +1,4 @@
-## Hola, soy Agustín 👋
+## Hola, soy Agustín 
 
 Estudiante avanzado de la **Licenciatura en Ciencias de Datos** en la Universidad de Buenos Aires (FCEyN). 
 
